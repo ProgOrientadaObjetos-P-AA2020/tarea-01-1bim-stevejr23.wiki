@@ -17,4 +17,4 @@ La aplicación dia nos servirá para poder crear diagramas.
 ![Imagen6](https://github.com/ProgOrientadaObjetos-P-AA2020/tarea-01-1bim-stevejr23/blob/master/AppDia/imagen5.png)
 8.-Esperamos que se nos abra la aplicación 
 ![Imagen7](https://github.com/ProgOrientadaObjetos-P-AA2020/tarea-01-1bim-stevejr23/blob/master/AppDia/imagen11.png)
-#Funciones básicas del uso del software DIA-UML
+# Funciones básicas del uso del software DIA-UML
