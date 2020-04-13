@@ -1,4 +1,6 @@
 # Como instalar la aplicación dia.
+La aplicación dia nos servirá para poder crear diagramas.
+
 1.-Ingresamos al link [Aplicación Dia](http://dia-installer.de/shapes/UML/index.html.es)
 
 2.-Una vez que ingresamos en el link nos dirigimos a la parte inferior de la pagina donde diga descargas y seleccionamos la opcion a la cual corresponda nuestro ordenador
