@@ -1,6 +1,9 @@
-# Como instalar la aplicación dia.
-La aplicación dia nos servirá para poder crear diagramas.
+# Funciones básicas del uso del software DIA-UML
+1.-La aplicación dia nos servirá para poder crear diagramas.
+2.-Nos permitirá visualizar gráficamente como se presentare el código para que pueda entender el cliente.
+3.-Nos facilitará la presentación de la documentación para que despues pueda obtener una revisión 
 
+# Como instalar la aplicación dia.
 1.-Ingresamos al link [Aplicación Dia](http://dia-installer.de/shapes/UML/index.html.es)
 
 2.-Una vez que ingresamos en el link nos dirigimos a la parte inferior de la pagina donde diga descargas y seleccionamos la opcion a la cual corresponda nuestro ordenador
@@ -17,4 +20,4 @@ La aplicación dia nos servirá para poder crear diagramas.
 ![Imagen6](https://github.com/ProgOrientadaObjetos-P-AA2020/tarea-01-1bim-stevejr23/blob/master/AppDia/imagen5.png)
 8.-Esperamos que se nos abra la aplicación 
 ![Imagen7](https://github.com/ProgOrientadaObjetos-P-AA2020/tarea-01-1bim-stevejr23/blob/master/AppDia/imagen11.png)
-# Funciones básicas del uso del software DIA-UML
+
