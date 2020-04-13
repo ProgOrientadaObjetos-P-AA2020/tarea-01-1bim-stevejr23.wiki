@@ -1,7 +1,9 @@
 # Funciones básicas del uso del software DIA-UML
 1.-La aplicación dia nos servirá para poder crear diagramas.
+
 2.-Nos permitirá visualizar gráficamente como se presentare el código para que pueda entender el cliente.
-3.-Nos facilitará la presentación de la documentación para que despues pueda obtener una revisión 
+
+3.-Nos facilitará la presentación de la documentación para que después pueda obtener una revisión.
 
 # Como instalar la aplicación dia.
 1.-Ingresamos al link [Aplicación Dia](http://dia-installer.de/shapes/UML/index.html.es)
